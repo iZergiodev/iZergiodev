@@ -1,4 +1,3 @@
-    <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:0D1117,100:D97757&text=Sergio%20Carretero&fontColor=FFFFFF&fontSize=52&fontAlignY=36&desc=Desarrollador%20de%20software%20con%20IA&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Sergio Carretero"/>
 
@@ -27,9 +26,6 @@ Soy **Sergio**, desarrollador de software en Córdoba. Construyo producto *fulls
 
 <p>
   <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code"/>
-  <img src="https://img.shields.io/badge/Claude-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude"/>
-  <img src="https://img.shields.io/badge/MCP-1E1E1E?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="Model Context Protocol"/>
-  <img src="https://img.shields.io/badge/Gemini_API-1A73E8?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API"/>
 </p>
 
 - **Desarrollo agéntico:** uso Claude Code a diario para planificar, implementar, revisar y probar código de principio a fin.
